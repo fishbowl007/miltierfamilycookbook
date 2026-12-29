@@ -1011,5 +1011,94 @@ window.RECIPES = [
     "extras": [],
     "pairs": [],
     "pairIdeas": []
+  },
+  {
+    "id": "sigita-miltier-mociutes-duona",
+    "title": "Močiutės duona (Grandma’s Rye Bread)",
+    "category": "Sides",
+    "createdBy": "Sigita Miltier",
+    "servings": 1,
+    "time": "About 20 hours rising, plus starter, baking and cooling",
+    "tags": [
+      "bread",
+      "Lithuanian",
+      "rye",
+      "family tradition",
+      "2011"
+    ],
+    "story": "In August 2011, Sigita baked rye bread with her mother, who was visiting from Lithuania. It was her way of sharing a familiar taste from her grandmother’s kitchen with her children.\n\nOriginal recipe: Charcute.Ray, August 1, 2011, “Mociutes Duona”: https://charcuteray.blogspot.com/ (August 1, 2011 post).\n\nMake ahead: Allow roughly 12 hours for the initial dough rise, 6 hours (or until doubled) after kneading, and 2 hours after shaping. The original does not specify the oven temperature, exact water quantity or number of loaves. Confirm the baking temperature with Sigita before making it. One unit in the servings control represents one original batch, not one person; the yield is not recorded.",
+    "ingredients": [
+      {
+        "q": 3,
+        "u": "lb",
+        "i": "dark rye flour for the dough"
+      },
+      {
+        "q": 3,
+        "u": "tbsp",
+        "i": "dark rye flour for the starter"
+      },
+      {
+        "q": 1,
+        "u": "clove",
+        "i": "garlic, finely chopped, for the starter"
+      },
+      {
+        "q": 2,
+        "u": "packages",
+        "i": "dry yeast"
+      },
+      {
+        "q": null,
+        "u": "",
+        "i": "warm water, as needed for starter and dough (quantity not recorded)"
+      },
+      {
+        "q": 3,
+        "u": "tbsp",
+        "i": "dark rye flour to dust the dough"
+      },
+      {
+        "q": 10,
+        "u": "tbsp",
+        "i": "sugar"
+      },
+      {
+        "q": 0.6666666666666666,
+        "u": "cup",
+        "i": "caraway seeds"
+      },
+      {
+        "q": null,
+        "u": "",
+        "i": "pinch of salt"
+      },
+      {
+        "q": null,
+        "u": "",
+        "i": "optional sugar and cold water for the crust glaze"
+      }
+    ],
+    "steps": [
+      "For the starter, stir the yeast into a little warm water with the chopped garlic and 3 tbsp rye flour. Let it rise for about an hour in a warm place, until doubled, then stir again.",
+      "Combine half the main rye flour with enough warm water to form a very soft, porridge-like mixture. Stir in the starter, scatter the separate 3 tbsp rye flour over the top, and cover loosely. Leave somewhere warm for approximately 12 hours.",
+      "Work the remaining flour into the dough and knead for about 20 minutes. Add the sugar, salt and caraway; continue kneading to distribute them. Smooth the dough with moistened hands.",
+      "Cover and leave to rise again for approximately 6 hours, or longer if needed to double.",
+      "With wet hands, shape the sticky dough and transfer it into greased loaf pans. Cover lightly and allow to rise in a warm spot for about 2 hours.",
+      "Before baking, confirm the oven temperature with Sigita (not specified in the original). Her recipe gives approximately 45 minutes of baking, checking for a hollow sound when the crust is tapped.",
+      "Switch off the oven and let the bread cool gradually. If desired, brush the crust with a little sugar dissolved in cold water. Remove from pans when the glaze dries; cool on a rack for at least an hour before slicing."
+    ],
+    "swaps": [
+      "Wheat flour may be used for the 3 tbsp in the starter."
+    ],
+    "extras": [
+      "Original family recipe; oven temperature and batch yield still need confirmation."
+    ],
+    "pairs": [],
+    "pairIdeas": [
+      "Butter and thin slices of smoked or aged meat",
+      "Cheese, tomato or cucumber",
+      "Fruit jam"
+    ]
   }
 ];
